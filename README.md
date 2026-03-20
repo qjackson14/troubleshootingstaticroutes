@@ -21,7 +21,7 @@
 
 <h2>Step-by-Step</h2>
 
-<br>🔧 Network Troubleshooting Instructions (CCNA Lab)</br>
+<b>🔧 Network Troubleshooting Instructions (CCNA Lab)</b>
 
 1. Confirm the Problem
 
